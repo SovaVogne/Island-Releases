@@ -19,6 +19,7 @@
 
 ## 📥 Скачать Island
 
+[![Download](https://img.shields.io/badge/СКАЧАТЬ-ISLAND-64dfc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SovaVogne/Island-Releases/releases/latest)
 
 
 ## 📸 Скриншоты приложения
