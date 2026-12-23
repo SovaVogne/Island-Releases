@@ -19,17 +19,12 @@
 
 ## 📥 Скачать Island
 
-[![Download](https://img.shields.io/badge/СКАЧАТЬ-ISLAND-64dfc4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SovaVogne/Island-Releases/releases/latest)
+
 
 ## 📸 Скриншоты приложения
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4a42e5ac-b9c7-40ea-bb47-0f182f80cb0f" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/ab8617e3-ab6c-48b4-bcd4-a3e543dd5d92" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/66fcdd2f-6f91-42d7-b5d5-5db5247ae323" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/4f10eee5-9c00-414c-b5d3-688488c0fa3a" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b1e8ff0b-09b5-4214-aeb7-ee5432334496" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/329b0f33-d4bc-47dd-8d29-ce9f88e37fc3" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/623aba8b-4dc8-4c9a-bef0-76b6021f65a8" />
-<img width="1908" height="1072" alt="image" src="https://github.com/user-attachments/assets/324d8cb9-37bd-4787-a6f8-7a688b1e7d48" />
+
+
+
 
 ## ✨ Возможности
 
