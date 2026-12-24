@@ -1,5 +1,5 @@
 🌴 ISLAND
-
+Если не открывается приложение скачайте https://developer.microsoft.com/en-us/microsoft-edge/webview2?form=MT00EZ
 ### Твой остров в мире игр
 
 ![Version](https://img.shields.io/github/v/release/SovaVogne/Island-Releases?style=for-the-badge&color=64dfc4)
