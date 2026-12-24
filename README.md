@@ -1,4 +1,4 @@
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/af673f3a-aa7f-40e1-8c44-e4c2db418977" /># 🌴 ISLAND
+🌴 ISLAND
 
 ### Твой остров в мире игр
 
@@ -28,6 +28,7 @@
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c12d7a1d-0e2f-4a63-bc53-5b52bdae6e47" />
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/57e4fcd3-397c-4023-a37f-39012f926628" />
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/30a7a608-27f2-4ba7-9796-89b7e91d0658" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/865d164b-0595-496b-9abe-b465cf5599b8" />
 
 
 
