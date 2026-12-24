@@ -1,4 +1,4 @@
-# 🌴 ISLAND
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/af673f3a-aa7f-40e1-8c44-e4c2db418977" /># 🌴 ISLAND
 
 ### Твой остров в мире игр
 
@@ -23,16 +23,13 @@
 
 
 ## 📸 Скриншоты приложения
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/189894bf-e269-4259-b7db-4e4b19a164bd" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/6db6895a-2ff4-4fa2-8213-e8983cdc774c" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/ce5a5daa-11be-406b-9a81-94b0ad95a2db" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/59817f99-eb98-45e6-95dd-192e81781cb9" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/77906075-e089-46a2-a1bb-65b818301570" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/773f18a7-494b-4abd-a325-fd5e8a09b2f3" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d1898606-5553-48a2-a0e9-dd3ab069b849" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/3180f911-8c47-4dc4-8466-0a8208a8c3b8" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/b25b2ca3-2c03-4686-803e-cbfb9e2821de" />
-<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/3b0bfd7d-96d4-4d13-8274-47d5f0ef08ff" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/29043cd0-523e-4a13-9db6-49c9385613f5" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/84919c99-adb6-4684-808c-ddc18fede7d4" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/c12d7a1d-0e2f-4a63-bc53-5b52bdae6e47" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/57e4fcd3-397c-4023-a37f-39012f926628" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/30a7a608-27f2-4ba7-9796-89b7e91d0658" />
+
+
 
 
 
